@@ -47,3 +47,6 @@ Once in editing mode you can use `hlcam_createcamera` or `hlcam_createcamera_nam
 * `Angle` - Not editable, shows this camera's current angles.
 * `FOV` - This camera's FOV. Updates realtime in game if it's currently in preview.
 * `Speed` - Rotation speed, higher values tracks the target better.
+
+### Interprocess Disconnector
+This program can be used to clean up after either program if they did not shut down properly.
